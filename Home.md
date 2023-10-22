@@ -1,4 +1,7 @@
 # Spc-cloud wiki
+## Sequelize
+It offers an ORM (Object-Relation Mapping) between the objects in the applications programming and the entities of the relational database.
+It unifies the way databases are accessed from the node.js scripts, independently of the actual database system connected to the R-side of ORM
 ## Useful links
 https://semaphoreci.com/community/tutorials/dockerizing-a-node-js-web-application
 
