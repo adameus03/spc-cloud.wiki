@@ -16,7 +16,7 @@ https://semaphoreci.com/community/tutorials/dockerizing-a-node-js-web-applicatio
 
 https://docs.docker.com/cloud/aci-integration/
 
-https://docs.docker.com/compose/compose-file/02-model (with architecture diagram!)
+https://docs.docker.com/compose/compose-file/02-model
 
 https://learn.microsoft.com/en-us/azure/container-instances/container-instances-volume-azure-files
 
