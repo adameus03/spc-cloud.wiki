@@ -8,7 +8,7 @@ The Sequelize object is initialized in the project in the https://github.com/ada
 ## How to quickly bring the locally hosted application into the public network?
 You can use reverse SSH tunneling and serveo.net to achieve that:
 ```
-$ ssh -R 80:<local_ip>:<local_port> serveo.net
+$ ssh -R 4321:<local_ip>:<local_port> serveo.net
 ```
 The connection will automatically shut down after some time.
 ## Useful links
